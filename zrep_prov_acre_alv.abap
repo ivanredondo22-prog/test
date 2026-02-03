@@ -46,7 +46,7 @@ CLASS lcl_report IMPLEMENTATION.
 
       lt_output = VALUE #( BASE lt_output
         FOR ls_vendor IN lt_vendors
-        ( partner_type = 'LIFNR'
+        ( partner_type = 'PROVEEDOR'
           partner_id   = ls_vendor-lifnr
           name1        = ls_vendor-name1
           city         = ls_vendor-ort01
@@ -64,7 +64,7 @@ CLASS lcl_report IMPLEMENTATION.
 
       lt_output = VALUE #( BASE lt_output
         FOR ls_creditor IN lt_creditors
-        ( partner_type = 'KUNNR'
+        ( partner_type = 'CLIENTE'
           partner_id   = ls_creditor-kunnr
           name1        = ls_creditor-name1
           city         = ls_creditor-ort01
